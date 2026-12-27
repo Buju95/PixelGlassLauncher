@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pixel Glass</string>
+    <string name="accessibility_service_label">Pixel Glass Screen Lock &amp; Gestures</string>
+    <string name="accessibility_service_description">Allows Pixel Glass Launcher to lock the screen on double-tap and open the split notifications or Quick Settings shade on swipe down. Does not read screen content.</string>
+</resources>
